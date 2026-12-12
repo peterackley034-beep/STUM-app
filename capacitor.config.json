@@ -1,0 +1,9 @@
+{
+  "appId": "com.stum.laborapp",
+  "appName": "STUM Labor",
+  "webDir": "www",
+  "backgroundColor": "#0F0754",
+  "android": {
+    "allowMixedContent": false
+  }
+}
